@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Game Buzz — Tecnologia & Eletrônicos</title>
+  <link rel="stylesheet" href="css/style.css">
+  <meta name="description" content="Game Buzz — Eletrônicos estilo mancer. Produtos tech com design moderno e performance.">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <div class="logo-glow">GB</div>
+      <h1>Game Buzz</h1>
+    </div>
+    <nav class="main-nav">
+      <a href="#home">Início</a>
+      <a href="#produtos">Produtos</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <button id="menu-btn" class="menu-btn" aria-label="Abrir menu">☰</button>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-inner">
+        <h2 class="eyebrow">Lançamento</h2>
+        <h1 class="hero-title">Game Buzz X1</h1>
+        <p class="hero-lead">Eletrônicos premium estilo <strong>mancer</strong>. Potência, design e tecnologia para jogadores e criadores.</p>
+        <div class="hero-cta">
+          <a class="btn primary" href="#produtos">Ver produtos</a>
+          <a class="btn ghost" href="#sobre">Como funciona</a>
+        </div>
+      </div>
+      <div class="hero-visual" id="hero-visual">
+        <!-- Interactive 3D-ish card rendered via CSS + JS -->
+        <div class="device-card">
+          <div class="screen">
+            <div class="scanline"></div>
+            <div class="hud">GB • X1</div>
+          </div>
+          <div class="base"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="produtos" class="section">
+      <h2>Produtos</h2>
+      <p class="section-lead">Nossos destaques — tecnologia pensada para desempenho.</p>
+      <div class="cards">
+        <article class="card">
+          <div class="card-badge">Novo</div>
+          <h3>Game Buzz X1</h3>
+          <p>Console portátil com GPU dedicada, bateria de longa duração e tela ultra.</p>
+          <div class="card-actions">
+            <a class="btn small" href="#contato">Comprar</a>
+            <a class="btn subtle" href="#sobre">Detalhes</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3>GB Audio Pro</h3>
+          <p>Headset com cancelamento ativo de ruído e som espacial.</p>
+          <div class="card-actions">
+            <a class="btn small" href="#contato">Comprar</a>
+            <a class="btn subtle" href="#sobre">Detalhes</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3>GB Dock</h3>
+          <p>Docking station com resfriamento e expansão para quem precisa de potência.</p>
+          <div class="card-actions">
+            <a class="btn small" href="#contato">Comprar</a>
+            <a class="btn subtle" href="#sobre">Detalhes</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="sobre" class="section alt">
+      <h2>Sobre o Game Buzz</h2>
+      <p>Game Buzz nasce com o objetivo de oferecer eletrônicos pensados para criatividade e desempenho. Inspirados em marcas de referência como <em>mancer</em>, entregamos design industrial, usabilidade e suporte técnico.</p>
+      <div class="features">
+        <div class="feature">
+          <h4>Design tecnológico</h4>
+          <p>Acabamento preto com elementos azuis, linhas limpas e materiais duráveis.</p>
+        </div>
+        <div class="feature">
+          <h4>Performance</h4>
+          <p>Componentes escolhidos para proporcionar experiência fluida em jogos e produção.</p>
+        </div>
+        <div class="feature">
+          <h4>Suporte</h4>
+          <p>Garantia, assistência técnica e atualizações contínuas.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contato" class="section contact">
+      <h2>Contato</h2>
+      <p>Quer comprar ou receber uma proposta? Envie uma mensagem.</p>
+      <form id="contact-form" class="contact-form" action="#" onsubmit="handleForm(event)">
+        <label>
+          Nome
+          <input type="text" name="nome" required placeholder="Seu nome">
+        </label>
+        <label>
+          Email
+          <input type="email" name="email" required placeholder="seu@exemplo.com">
+        </label>
+        <label>
+          Mensagem
+          <textarea name="mensagem" rows="4" required placeholder="Quero saber mais..."></textarea>
+        </label>
+        <div class="form-actions">
+          <button class="btn primary" type="submit">Enviar</button>
+          <button class="btn ghost" type="reset">Limpar</button>
+        </div>
+        <p class="form-note" id="form-note" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>© Game Buzz — Todos os direitos reservados</div>
+    <div class="socials">
+      <a href="#" aria-label="Instagram">@gamebuzz</a>
+      <a href="#" aria-label="Twitter">@gamebuzz</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
